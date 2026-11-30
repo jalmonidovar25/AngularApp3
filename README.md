@@ -1,59 +1,85 @@
-# AngularApp3
+# Book Browser App
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.2.5.
+## Project Description
+The Book Browser App is an Angular application developed
+for the Angular Development course at triOS College.
+It allows users to browse and manage books, register
+an account, and log in.
 
-## Development server
+## Features
+- View available books
+- Add new books
+- Update existing books
+- Delete books
+- User registration
+- User login
+- Password hashing and verification
+- MySQL database integration
+- Responsive navigation menu
 
-To start a local development server, run:
+## Technologies Used
+- Angular
+- TypeScript
+- HTML
+- CSS
+- PHP
+- MySQL
+- XAMPP
+- Git and GitHub
 
-```bash
-ng serve
-```
+## How to Run Locally
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+1. Clone the frontend and backend repositories.
+2. Place the AngularApp3API folder inside XAMPP's htdocs.
+3. Start Apache and MySQL in XAMPP.
+4. Import angularapp3_db.sql using phpMyAdmin.
+5. Open the AngularApp3 project in Visual Studio Code.
+6. Run the following commands:
 
 ```bash
-ng test
+npm install
+ng serve -o
 ```
 
-## Running end-to-end tests
+7. Open http://localhost:4200/ in your browser.
 
-For end-to-end (e2e) testing, run:
+## Developer and Responsibilities
 
-```bash
-ng e2e
-```
+Jhoana Almonidovar - Individual Developer
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+- Angular component implementation
+- Frontend and backend integration
+- Database setup and management
+- User registration and login implementation
+- UI styling, debugging, and manual testing
+- GitHub version control
 
-## Additional Resources
+AI was used to assist with code generation,
+explanations, and troubleshooting.
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Testing
+
+The following features were manually tested successfully:
+
+- Book listing
+- Adding, updating, and deleting books
+- User registration
+- Valid and invalid login
+
+Automated unit tests have not been verified.
+
+## Known Limitations and Future Improvements
+
+- Session-based authentication
+- Protected routes and API authorization
+- Logout functionality
+- Search and filtering
+- Additional automated testing
+
+## GitHub Repositories
+
+Frontend:
+https://github.com/jalmonidovar25/AngularApp3
+
+Backend:
+https://github.com/jalmonidovar25/AngularApp3API
