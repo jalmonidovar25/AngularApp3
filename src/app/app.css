@@ -1,4 +1,3 @@
-
 header {
   background-color: #2563eb;
   color: white;
@@ -8,6 +7,14 @@ header {
 
 h1 {
   margin: 0 0 15px;
+}
+
+/* Navigation layout and spacing */
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
 }
 
 nav a {

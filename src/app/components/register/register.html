@@ -1,0 +1,38 @@
+<section class="form-container">
+  <h2>Create an Account</h2>
+
+  <form (ngSubmit)="register()">
+
+    <label>Full Name</label>
+    <input
+      type="text"
+      name="name"
+      [(ngModel)]="name"
+      required
+    />
+
+    <label>Email Address</label>
+    <input
+      type="email"
+      name="email"
+      [(ngModel)]="email"
+      required
+    />
+
+    <label>Password</label>
+    <input
+      type="password"
+      name="password"
+      [(ngModel)]="password"
+      minlength="6"
+      required
+    />
+
+    <button type="submit">Register</button>
+
+  </form>
+
+  @if (message) {
+    <p>{{ message }}</p>
+  }
+</section>
